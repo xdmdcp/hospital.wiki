@@ -1,4 +1,4 @@
-# 部署说明
+## 部署说明
 
 1. 运行 /src/main/resource 文件夹下（mysql数据库脚本） `hospital.sql` 创建数据库 `hospital`
 
